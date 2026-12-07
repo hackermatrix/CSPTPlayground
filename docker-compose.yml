@@ -16,7 +16,7 @@ services:
     build: 
       context: ./frontend
       args:
-        - REACT_APP_BACKEND_HOST=api.csptlab.hrishikeshpjadhav.com
+        - REACT_APP_BACKEND_HOST=apicsptlab.hrishikeshpjadhav.com
         - REACT_APP_BACKEND_PORT=443
     depends_on:
       - backend
