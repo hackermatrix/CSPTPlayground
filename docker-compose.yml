@@ -4,9 +4,6 @@ services:
 
   backend:
     build: ./backend
-    container_name: backend
-    ports:
-      - "8000:8000" 
     depends_on:
       - mongodb
     links:
@@ -18,10 +15,7 @@ services:
     build: 
       context: ./frontend
       args:
-        - REACT_APP_BACKEND_HOST=localhost
-        - REACT_APP_BACKEND_PORT=8000
-    container_name: frontend
-    ports:
-      - "3000:3000"
+        - REACT_APP_BACKEND_HOST=api.csptlab.hrishikeshpjadhav.com
+        - REACT_APP_BACKEND_PORT=443
     depends_on:
       - backend
