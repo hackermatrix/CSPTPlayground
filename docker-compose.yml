@@ -1,6 +1,7 @@
 services:
   mongodb:
-    image: mongodb/mongodb-community-server
+    # 8.x refuses to start on Linux 6.19–7.0.13 (SERVER-121912); 7.0 doesn't use rseq-based tcmalloc
+    image: mongodb/mongodb-community-server:7.0-ubuntu2204
 
   backend:
     build: ./backend
